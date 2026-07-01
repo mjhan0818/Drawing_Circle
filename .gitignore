@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+
+# Local calibration, learning state, and run logs
+circle_tuner_config.json
+circle_tuner_best.json
+circle_tuner_rl.json
+circle_tuner_log.csv
+
+# Debug screenshots generated during calibration/OCR/shape analysis
+debug_*.png
+
+# Accidental score-named empty files
+100.0
+5.8
+9.2
+9.41
+95.0
